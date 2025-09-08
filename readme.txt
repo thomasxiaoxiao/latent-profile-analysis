@@ -1,3 +1,28 @@
+# LPA Implementation (Platform-Validated)
+
+This repository provides a platform-validated version of the **Label Profile Analysis (LPA)** by in the paper [Mixture models for data with unknown distributions] (https://arxiv.org/abs/2502.19605). Implementation originally developed by [Mark Newman](https://websites.umich.edu/~mejn/lpa/).  
+
+The only modification from the original source is the **Makefile**, which has been updated to include **OS platform validations** for easier compilation across environments.
+
+---
+
+## ⚠️ Platform Notes
+- **Windows is not tested**.  
+  Please be aware that Windows is generally **not recommended** for scientific computing (by me).  
+
+---
+
+## 📖 Citation
+If you use this code in your work, please cite:
+
+bibtex
+@article{newman2025mixture,
+  title={Mixture models for data with unknown distributions},
+  author={Newman, MEJ},
+  journal={arXiv preprint arXiv:2502.19605},
+  year={2025}
+}
+
 This package contains Python and C code for fitting the basis-function
 mixture model of Newman (2025).
 
